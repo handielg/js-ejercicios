@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. Generador de contraseñas | Ejercicios de JavaScript</title>
+  <meta name="description" content="Crea una contraseña aleatoria con la longitud que elijas.">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="js_ejercicio7.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>7. Generador de contraseñas</h1>
+    <p>Crea una contraseña aleatoria con la longitud que elijas.</p>
+    <div class="ejercicio">
+      <form id="formulario" class="fila" novalidate>
+        <div class="campo">
+          <label for="longitud">Longitud (de 4 a 100)</label>
+          <input type="number" id="longitud" min="4" max="100" value="12">
+        </div>
+        <button type="submit">Generar contraseña</button>
+      </form>
+      <p class="error" id="error" role="alert"></p>
+      <output class="contrasena" id="contrasena" for="longitud"></output>
+    </div>
+    <nav aria-label="Ejercicios">
+      <a href="js_ejercicio_6.html" rel="prev">Anterior</a>
+      <a href="index.html">Índice</a>
+      <a href="js_ejercicio_8.html" rel="next">Siguiente</a>
+    </nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,230 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 1rem;
+  background: #eef1f0;
+  color: #1d2b28;
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+  transition: background-color 0.3s;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.625rem, 1.3rem + 1.6vw, 2.25rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+a {
+  color: #0b5d4e;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: #083f35;
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid #e08a1e;
+  outline-offset: 2px;
+}
+
+/* Índice */
+.indice {
+  margin-top: 1.5rem;
+  padding-left: 1.75rem;
+}
+
+.indice li {
+  padding: 0.75rem 0 0.75rem 0.25rem;
+  border-top: 1px solid #d5dddb;
+}
+
+.indice a {
+  font-weight: 600;
+}
+
+/* Ejercicios */
+.ejercicio {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+  margin: 1.5rem 0;
+  padding: 1.5rem 0;
+  border-block: 1px solid #d5dddb;
+}
+
+.ejercicio p:empty,
+.contrasena:empty {
+  display: none;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+button {
+  padding: 0.625rem 1.25rem;
+  border: 2px solid #0b5d4e;
+  border-radius: 0.5rem;
+  background: #0b5d4e;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #083f35;
+  background: #083f35;
+}
+
+.secundario {
+  background: #fff;
+  color: #0b5d4e;
+}
+
+.secundario:hover {
+  background: #e3efec;
+}
+
+button:disabled {
+  border-color: #d5dddb;
+  background: #e9eeec;
+  color: #5b6b67;
+  cursor: not-allowed;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.fila {
+  display: grid;
+  gap: 1rem;
+  width: 100%;
+}
+
+.campo {
+  width: 100%;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 2px solid #7d8d89;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.campo input:hover,
+.campo textarea:hover {
+  border-color: #0b5d4e;
+}
+
+.campo textarea {
+  display: block;
+  resize: vertical;
+}
+
+.error {
+  color: #a3211b;
+  font-weight: 600;
+}
+
+.cifra {
+  font-size: 2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.contrasena {
+  font: 600 1.375rem/1.4 ui-monospace, Menlo, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+
+.lista {
+  width: 100%;
+  padding: 0;
+  list-style: none;
+}
+
+.lista:empty {
+  display: none;
+}
+
+.lista li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid #d5dddb;
+  overflow-wrap: anywhere;
+}
+
+.lista label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  cursor: pointer;
+}
+
+.lista input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: #0b5d4e;
+}
+
+.lista input:checked + span {
+  color: #5b6b67;
+  text-decoration: line-through;
+}
+
+@media (min-width: 40rem) {
+  body {
+    padding: 3rem 1rem;
+  }
+
+  main {
+    padding: 2.5rem;
+  }
+
+  .fila {
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+  }
+
+  form.fila {
+    grid-template-columns: 1fr auto;
+  }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9. Lista de tareas con localStorage | Ejercicios de JavaScript</title>
+  <meta name="description" content="Las tareas se guardan en el navegador y siguen aquí al recargar la página.">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="js_ejercicio9.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>9. Lista de tareas con localStorage</h1>
+    <p>Las tareas se guardan en el navegador y siguen aquí al recargar la página.</p>
+    <div class="ejercicio">
+      <form id="formulario" class="fila">
+        <div class="campo">
+          <label for="texto">Nueva tarea</label>
+          <input type="text" id="texto" autocomplete="off">
+        </div>
+        <button type="submit">Agregar</button>
+      </form>
+      <p class="error" id="error" role="alert"></p>
+      <ul class="lista" id="lista"></ul>
+      <button type="button" class="secundario" id="limpiar">Limpiar completadas</button>
+    </div>
+    <nav aria-label="Ejercicios">
+      <a href="js_ejercicio_8.html" rel="prev">Anterior</a>
+      <a href="index.html">Índice</a>
+    </nav>
+  </main>
+</body>
+</html>
